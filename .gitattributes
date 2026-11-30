@@ -1,0 +1,7 @@
+dados/** -text
+resultados/*.csv -text
+*.zip binary
+*.ZIP binary
+*.pdf binary
+*.docx binary
+*.png binary

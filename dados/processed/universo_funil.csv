@@ -1,0 +1,56 @@
+﻿ano;etapa;empresas
+2020;códigos de ação negociados na B3 no ano (raízes);330
+2020;com negócio em >= 50% dos pregões;268
+2020;com CNPJ identificado (FCA de todos os anos + tabela manual);268
+2020;empresas (CNPJs distintos);268
+2020;listada em 31/12 (negócio nos últimos 20 pregões do ano);266
+2020;sem emissores estrangeiros;265
+2020;sem financeiras;233
+2020;sem holdings duplicadas;229
+2020;exercício terminando em dezembro;224
+2020;com DFP do ano t;222
+2020;com FRE do ano t-1;221
+2021;códigos de ação negociados na B3 no ano (raízes);380
+2021;com negócio em >= 50% dos pregões;318
+2021;com CNPJ identificado (FCA de todos os anos + tabela manual);318
+2021;empresas (CNPJs distintos);318
+2021;listada em 31/12 (negócio nos últimos 20 pregões do ano);315
+2021;sem emissores estrangeiros;314
+2021;sem financeiras;280
+2021;sem holdings duplicadas;276
+2021;exercício terminando em dezembro;271
+2021;com DFP do ano t;267
+2021;com FRE do ano t-1;261
+2022;códigos de ação negociados na B3 no ano (raízes);365
+2022;com negócio em >= 50% dos pregões;319
+2022;com CNPJ identificado (FCA de todos os anos + tabela manual);319
+2022;empresas (CNPJs distintos);319
+2022;listada em 31/12 (negócio nos últimos 20 pregões do ano);316
+2022;sem emissores estrangeiros;315
+2022;sem financeiras;285
+2022;sem holdings duplicadas;281
+2022;exercício terminando em dezembro;275
+2022;com DFP do ano t;273
+2022;com FRE do ano t-1;273
+2023;códigos de ação negociados na B3 no ano (raízes);353
+2023;com negócio em >= 50% dos pregões;306
+2023;com CNPJ identificado (FCA de todos os anos + tabela manual);306
+2023;empresas (CNPJs distintos);306
+2023;listada em 31/12 (negócio nos últimos 20 pregões do ano);300
+2023;sem emissores estrangeiros;299
+2023;sem financeiras;272
+2023;sem holdings duplicadas;268
+2023;exercício terminando em dezembro;262
+2023;com DFP do ano t;262
+2023;com FRE do ano t-1;262
+2024;códigos de ação negociados na B3 no ano (raízes);344
+2024;com negócio em >= 50% dos pregões;302
+2024;com CNPJ identificado (FCA de todos os anos + tabela manual);302
+2024;empresas (CNPJs distintos);302
+2024;listada em 31/12 (negócio nos últimos 20 pregões do ano);295
+2024;sem emissores estrangeiros;294
+2024;sem financeiras;269
+2024;sem holdings duplicadas;266
+2024;exercício terminando em dezembro;260
+2024;com DFP do ano t;259
+2024;com FRE do ano t-1;259

@@ -1,0 +1,35 @@
+﻿;Modelo 6 (H8)
+PART_ADMc;-0.411
+PART_ADMc (ep);(0.268)
+PART_ADMc × SEMCTRL;0.844*
+PART_ADMc × SEMCTRL (ep);(0.475)
+INDEPc;-0.049
+INDEPc (ep);(0.165)
+INDEPc × SEMCTRL;-0.289
+INDEPc × SEMCTRL (ep);(0.229)
+GA_RECc;-0.087
+GA_RECc (ep);(0.172)
+GA_RECc × SEMCTRL;-0.502*
+GA_RECc × SEMCTRL (ep);(0.300)
+SEMCTRL;0.039
+SEMCTRL (ep);(0.076)
+ESTATAL;-0.456***
+ESTATAL (ep);(0.140)
+ESTATAL_IND;-0.053
+ESTATAL_IND (ep);(0.216)
+TAM;0.009
+TAM (ep);(0.028)
+ALAV;-0.536**
+ALAV (ep);(0.261)
+CRESC;0.171***
+CRESC (ep);(0.060)
+NM;-0.187*
+NM (ep);(0.107)
+N2;0.018
+N2 (ep);(0.216)
+N1;-0.212*
+N1 (ep);(0.123)
+N;1063
+Empresas;265
+Empresas-ano sem controlador;219
+R² ajustado;0.220

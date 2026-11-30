@@ -1,0 +1,5 @@
+﻿Hipótese;Enunciado;Estimativa;Decisão pelo plano
+H1;U invertido em VOT (Modelo 1);"b1 = -0.920 (p = 0.231); b2 = 0.928 (p = 0.148); vértice = 0.496; Lind–Mehlum p = 0.944";não confirmada
+H2;wedge → menor Q (Modelo 1);"b3 = -0.109 (p = 0.726; IC 95% -0.715 a 0.498)";não confirmada
+H3;wedge → pior governança (Modelo 3);"EMM do wedge = 0.092 (p = 0.185; IC 95% -0.044 a 0.228)";não confirmada
+H4;governança → maior Q e menor dano do wedge (Modelo 2);"b4 = 0.713 (p = 0.021); b5 = -1.219 (p = 0.409)";confirmada só a parte governança → valor

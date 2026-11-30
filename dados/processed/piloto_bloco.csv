@@ -1,0 +1,300 @@
+﻿cnpj;ano;Acionista;Tipo_Pessoa_Acionista;pct_on;pct_pn;pct_total;marcado_s;cadeia_s;grupo;ente_acima;acordo;acordo_verificado;no_bloco;referencia;fator_cadeia;profundidade
+33.000.167/0001-01;2023;BNDES Participações - BNDESPAR;PJ;0,0;;6,901;False;True;União;União;False;False;True;False;1,0;0
+33.000.167/0001-01;2023;Banco Nacional de Desenvolvimento Econômico e Social - BNDES;PJ;0,0;;1,037;False;True;União;União;False;False;True;False;1,0;0
+33.000.167/0001-01;2023;BlackRock Inc;PJ;0,0;;2,151;False;False;;;False;False;False;False;1,0;0
+33.000.167/0001-01;2023;GQG Partners LLC;PJ;5,64;;5,45;False;False;;;False;False;False;False;1,0;0
+33.000.167/0001-01;2023;União Federal;PJ;50,258;;28,675;True;False;União;;False;False;True;False;1,0;0
+33.000.167/0001-01;2024;Banco Nacional de Desenvolvimento Econômico e Social - BNDES;PJ;0,0;;1,037;False;True;União;União;False;False;True;False;1,0;0
+33.000.167/0001-01;2024;BNDES Participações - BNDESPAR;PJ;0,0;;6,901;False;True;União;União;False;False;True;False;1,0;0
+33.000.167/0001-01;2024;BlackRock Inc;PJ;0,0;;2,151;False;False;;;False;False;False;False;1,0;0
+33.000.167/0001-01;2024;GQG Partners LLC;PJ;5,64;;5,451;False;False;;;False;False;False;False;1,0;0
+33.000.167/0001-01;2024;União Federal;PJ;50,259;;28,675;True;False;União;;False;False;True;False;1,0;0
+17.155.730/0001-64;2023;BlackRock Inc.;PJ;0,0;;10,016;False;False;;;False;False;False;False;1,0;0
+17.155.730/0001-64;2023;FIA Dinâmica Energia;PJ;32,002;;16,01;False;False;;;False;False;False;False;1,0;0
+17.155.730/0001-64;2023;Estado de Minas Gerais (Casa Civil);PJ;50,966;;17,037;True;False;Estado: MINAS GERAIS;;False;False;True;False;1,0;0
+17.155.730/0001-64;2023;BNDES Participações S.A.;PJ;11,145;;3,725;False;False;União;;False;False;False;False;1,0;0
+17.155.730/0001-64;2024;BNDES Participações S.A.;PJ;11,145;;3,725;False;False;União;;False;False;False;False;1,0;0
+17.155.730/0001-64;2024;BlackRock Inc.;PJ;0,0;;9,882;False;False;;;False;False;False;False;1,0;0
+17.155.730/0001-64;2024;Estado de Minas Gerais (Casa Civil);PJ;50,966;;17,037;True;False;Estado: MINAS GERAIS;;False;False;True;False;1,0;0
+17.155.730/0001-64;2024;FIA Dinâmica Energia;PJ;32,144;;15,966;False;False;;;False;False;False;False;1,0;0
+43.776.517/0001-80;2023;Governo do Estado de São Paulo;PJ;50,256;;50,256;True;False;Estado: SÃO PAULO;;False;False;True;False;1,0;0
+43.776.517/0001-80;2023;Companhia Paulista de Parcerias - CPP;PJ;0,001;;0,001;True;False;Estado: SÃO PAULO;;False;False;True;False;1,0;0
+43.776.517/0001-80;2024;Companhia Paulista de Parcerias - CPP;PJ;0,0;;0,0;True;False;Estado: SÃO PAULO;Estado: SÃO PAULO;False;False;True;False;1,0;0
+43.776.517/0001-80;2024;Governo do Estado de São Paulo;PJ;50,256;;50,256;True;False;Estado: SÃO PAULO;;False;False;True;False;1,0;0
+76.483.817/0001-20;2023;BNDES Participações S.A. - BNDESPAR;PJ;12,443;;23,965;False;False;União;União;False;False;False;False;1,0;0
+76.483.817/0001-20;2023;LSV Asset Management (FUNDOS);PF;0,0;;3,057;False;False;;;False;False;False;False;1,0;0
+76.483.817/0001-20;2023;Victor Adler;PF;0,014;;0,02;False;False;;;False;False;False;False;1,0;0
+76.483.817/0001-20;2023;ESTADO DO PARANÁ;PJ;69,662;;31,071;True;False;Estado: PARANÁ;Estado: PARANÁ;False;False;True;False;1,0;0
+76.483.817/0001-20;2024;BNDES Participações S.A. - BNDESPAR;PJ;10,087;;21,986;False;False;União;;False;False;False;False;1,0;0
+76.483.817/0001-20;2024;BlackRock, Inc.;PJ;0,182;;3,851;False;False;;;False;False;False;False;1,0;0
+76.483.817/0001-20;2024;ESTADO DO PARANÁ;PJ;27,574;;15,913;False;False;Estado: PARANÁ;;False;False;False;True;1,0;0
+76.483.817/0001-20;2024;GQG Partners LLC.;PJ;4,528;;1,974;False;False;;;False;False;False;False;1,0;0
+76.483.817/0001-20;2024;RADAR GESTORA DE RECURSOS LTDA.;PJ;5,08;;2,215;False;False;;;False;False;False;False;1,0;0
+76.483.817/0001-20;2024;Victor Adler;PF;0,307;;0,283;False;False;;;False;False;False;False;1,0;0
+00.001.180/0001-26;2023;BNDES Participações S.A. - BNDESPAR;PJ;3,549;;3,929;False;False;União;;False;False;False;True;1,0;0
+00.001.180/0001-26;2023;Victor Adler;PF;0,011;;0,027;False;False;;;False;False;False;False;1,0;0
+00.001.180/0001-26;2023;BANCO NACIONAL DE DESENVOLVIMENTO ECONÔMICO E SOCIAL - BNDES;PJ;3,677;;4,022;False;False;União;;False;False;False;True;1,0;0
+00.001.180/0001-26;2023;União Federal;PJ;32,949;;28,949;False;False;União;;False;False;False;True;1,0;0
+00.001.180/0001-26;2023;3G Radar Gestora de Recursos Ltda.;PJ;0,047;;1,361;False;False;;;False;False;False;False;1,0;0
+00.001.180/0001-26;2023;GIC Private;PJ;6,81;;6,353;False;False;;;False;False;False;False;1,0;0
+00.001.180/0001-26;2023;Geração Futuro L. Par FIA;PJ;1,572;;2,13;False;False;;;False;False;False;False;1,0;0
+00.001.180/0001-26;2023;Fundo Nacional de Desenvolvimento - FND;PJ;2,25;;1,977;False;False;União;;False;False;False;True;1,0;0
+00.001.180/0001-26;2023;Fundo de Investimento Caixa FGHab Multimercado;PJ;0,049;;0,043;False;False;União;;False;False;False;True;1,0;0
+00.001.180/0001-26;2023;Banco do Nordeste;PJ;0,07;;0,062;False;False;União;;False;False;False;True;1,0;0
+00.001.180/0001-26;2023;Petros;PJ;0,175;;0,155;False;False;;;False;False;False;False;1,0;0
+00.001.180/0001-26;2023;Caixa de Previdência dos Func. do Banco do Brasil;PJ;0,948;;0,888;False;False;;;False;False;False;False;1,0;0
+00.001.180/0001-26;2023;Banco do Brasil DTVM;PJ;1,041;;0,973;False;False;;;False;False;False;False;1,0;0
+00.001.180/0001-26;2023;Caixa DTVM;PJ;2,106;;1,872;False;False;;;False;False;False;False;1,0;0
+00.001.180/0001-26;2024;3G Radar Gestora de Recursos Ltda.;PJ;0,017;;1,306;False;False;;;False;False;False;False;1,0;0
+00.001.180/0001-26;2024;Banco do Nordeste;PJ;0,022;;0,02;False;False;União;;False;False;False;True;1,0;0
+00.001.180/0001-26;2024;BANCO NACIONAL DE DESENVOLVIMENTO ECONÔMICO E SOCIAL - BNDES;PJ;3,678;;4,023;False;False;União;;False;False;False;True;1,0;0
+00.001.180/0001-26;2024;BB GESTÃO DE RECURSOS DTVM S.A;PJ;1,08;;1,041;False;False;;;False;False;False;False;1,0;0
+00.001.180/0001-26;2024;BNDES Participações S.A. - BNDESPAR;PJ;3,55;;3,929;False;False;União;;False;False;False;True;1,0;0
+00.001.180/0001-26;2024;Caixa de Previdência dos Func. do Banco do Brasil;PJ;0,982;;0,917;False;False;;;False;False;False;False;1,0;0
+00.001.180/0001-26;2024;Caixa D.T.V.M.;PJ;1,781;;1,574;False;False;;;False;False;False;False;1,0;0
+00.001.180/0001-26;2024;Fundo de Investimento Caixa FGHab Multimercado;PJ;0,049;;0,043;False;False;União;;False;False;False;True;1,0;0
+00.001.180/0001-26;2024;Fundo Nacional de Desenvolvimento - FND;PJ;2,251;;1,977;False;False;União;;False;False;False;True;1,0;0
+00.001.180/0001-26;2024;Geração Futuro L. Par FIA;PJ;0,042;;0,955;False;False;;;False;False;False;False;1,0;0
+00.001.180/0001-26;2024;GIC Private;PJ;6,385;;5,952;False;False;;;False;False;False;False;1,0;0
+00.001.180/0001-26;2024;Petros;PJ;0,235;;0,209;False;False;;;False;False;False;False;1,0;0
+00.001.180/0001-26;2024;União Federal;PJ;32,949;;28,949;False;False;União;;False;False;False;True;1,0;0
+00.001.180/0001-26;2024;VIC DTVM;PJ;0,011;;0,025;False;False;;;False;False;False;False;1,0;0
+00.001.180/0001-26;2024;Victor Adler;PF;0,001;;0,003;False;False;;;False;False;False;False;1,0;0
+33.592.510/0001-54;2023;Governo Federal;PF;0,0;;0,001;False;False;;;False;False;False;False;1,0;0
+33.592.510/0001-54;2023;Mitsui & Co., Ltd;PJ;6,309;;6,309;False;False;;;False;False;False;False;1,0;0
+33.592.510/0001-54;2023;Capital World Investors;PF;7,039;;7,039;False;False;;;False;False;False;False;1,0;0
+33.592.510/0001-54;2023;Caixa de Previdência dos Funcionários do Banco do Brasil - PREVI.;PJ;8,685;;8,685;False;False;;;False;False;False;True;1,0;0
+33.592.510/0001-54;2023;BlackRock, Inc.;PJ;5,789;;5,789;False;False;;;False;False;False;False;1,0;0
+33.592.510/0001-54;2024;BLACKROCK, INC.;PJ;6,118;;6,118;False;False;;;False;False;False;False;1,0;0
+33.592.510/0001-54;2024;Caixa de Previdência dos Funcionários do Banco do Brasil - PREVI;PJ;8,679;;8,679;False;False;;;False;False;False;True;1,0;0
+33.592.510/0001-54;2024;GOVERNO FEDERAL;PJ;0,0;;0,0;False;False;;;False;False;False;False;1,0;0
+33.592.510/0001-54;2024;MITSUI AMP CO., LTD;PJ;6,309;;6,309;False;False;;;False;False;False;False;1,0;0
+07.689.002/0001-89;2023;BRANDES INVESTMENTS PARTNERS, L.P.;PJ;15,135;;15,135;False;False;;;False;False;False;True;1,0;0
+07.689.002/0001-89;2023;BNDES Participações - BNDESPAR;PJ;5,37;;5,37;False;False;União;;False;False;False;False;1,0;0
+07.689.002/0001-89;2024;BNDES Participações - BNDESPAR;PJ;5,37;;5,37;False;False;União;;False;False;False;False;1,0;0
+07.689.002/0001-89;2024;BRANDES INVESTMENTS PARTNERS, L.P.;PJ;14,966;;14,966;False;False;;;False;False;False;True;1,0;0
+92.754.738/0001-62;2023;J.P. Morgan Chase & Co. (Gestor/Administrador - Vide item 15.8 a seguir);PJ;5,15;;5,15;False;False;;;False;False;False;True;1,0;0
+92.754.738/0001-62;2024;ARGA Investment Management, LP;PJ;5,181;;5,181;False;False;;;False;False;False;False;1,0;0
+92.754.738/0001-62;2024;BlackRock, Inc. (Gestor/Administrador - Ver item 6.6 abaixo);PJ;15,029;;15,029;False;False;;;False;False;False;True;1,0;0
+92.754.738/0001-62;2024;SCHRODER INVESTMENT MANAGEMENT BRASIL LTDA. (GESTOR/ADMINISTRADOR - VER ITEM 6.6 ABAIXO);PJ;5,044;;5,044;False;False;;;False;False;False;False;1,0;0
+16.670.085/0001-55;2023;José Salim Mattar Júnior;PF;3,617;;3,617;False;False;;;True;False;False;True;1,0;0
+16.670.085/0001-55;2023;Eugênio Pacelli Mattar;PF;4,251;;4,251;False;False;;;True;False;False;True;1,0;0
+16.670.085/0001-55;2023;Antônio Cláudio Brandão Resende;PF;3,924;;3,924;False;False;;;True;False;False;True;1,0;0
+16.670.085/0001-55;2023;Flávio Brandão Resende;PF;2,92;;2,92;False;False;;;True;False;False;True;1,0;0
+16.670.085/0001-55;2023;Luis Fernando Memoria Porto;PF;1,821;;1,821;False;False;;;True;False;False;True;1,0;0
+16.670.085/0001-55;2023;Sergio Augusto Guerra de Resende;PF;2,01;;2,01;False;False;;;True;False;False;True;1,0;0
+16.670.085/0001-55;2023;Dirley Pingnatti Ricci;PF;1,38;;1,38;False;False;;;True;False;False;True;1,0;0
+16.670.085/0001-55;2023;RCC Participações sociais Ltda.;PJ;0,451;;0,451;False;False;;;True;False;False;True;1,0;0
+16.670.085/0001-55;2024;Antônio Cláudio Brandão Resende;PF;3,733;;3,733;False;False;;;True;False;False;True;1,0;0
+16.670.085/0001-55;2024;Dirley Pingnatti Ricci;PF;1,288;;1,288;False;False;;;True;False;False;True;1,0;0
+16.670.085/0001-55;2024;Eugênio Pacelli Mattar;PF;3,903;;3,903;False;False;;;True;False;False;True;1,0;0
+16.670.085/0001-55;2024;Flávio Brandão Resende;PF;2,923;;2,923;False;False;;;True;False;False;True;1,0;0
+16.670.085/0001-55;2024;José Salim Mattar Júnior;PF;3,391;;3,391;False;False;;;True;False;False;True;1,0;0
+16.670.085/0001-55;2024;Luis Fernando Memoria Porto;PF;1,602;;1,602;False;False;;;True;False;False;True;1,0;0
+16.670.085/0001-55;2024;RCC Participações sociais Ltda.;PJ;0,392;;0,392;False;False;;;True;False;False;True;1,0;0
+16.670.085/0001-55;2024;Sergio Augusto Guerra de Resende;PF;1,968;;1,968;False;False;;;True;False;False;True;1,0;0
+84.429.695/0001-11;2023;Thomas Werninghaus Tavares;PF;0,001;;0,001;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2023;Wernin Administradora Ltda;PJ;0,672;;0,672;True;False;;;False;False;True;False;0,9999800000000001;1
+84.429.695/0001-11;2023;EW Administradora Eireli;PJ;0,294;;0,294;True;False;;;False;False;True;False;1,0;1
+84.429.695/0001-11;2023;Laura Augusta da Silva;PF;0,006;;0,006;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2023;Joana Zimmermann da Silva;PF;0,001;;0,001;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2023;Zaira Zimmermann Da Silva Fernandes;PF;0,001;;0,001;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2023;Bruna da Silva Bartsch Langsch;PF;0,02;;0,02;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2023;Ricardo Bartsch Filho;PF;0,02;;0,02;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2023;Walter Janssen Neto;PF;0,102;;0,102;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2023;Alberto da Silva Geffert;PF;0,155;;0,155;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2023;Júlia da Silva Geffert de Oliveira;PF;0,155;;0,155;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2023;Bruno Werninghaus de Carvalho;PF;0,001;;0,001;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2023;WPA Participações e Serviços S.A.;PJ;50,088;;50,088;True;False;;;False;False;True;False;0,9999840556261108;3
+84.429.695/0001-11;2023;Maia Peixer Behnke;PF;0,003;;0,003;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2023;ZZS Administradora Ltda;PJ;0,943;;0,943;True;False;;;False;False;True;False;0,9999700002;2
+84.429.695/0001-11;2023;LIPEJU Participações Ltda;PJ;0,211;;0,211;True;False;;;False;False;True;False;0,9999800000999999;2
+84.429.695/0001-11;2023;Joaquim Werninghaus Tavares;PF;0,001;;0,001;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2023;Theo Werninghaus Tavares;PF;0,001;;0,001;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2023;Daniel Ricardo Behnke;PF;0,01;;0,01;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2023;Davi Ricardo Behnke;PF;0,008;;0,008;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2023;LWB Administradora Eireli;PJ;0,29;;0,29;True;False;;;False;False;True;False;1,0;1
+84.429.695/0001-11;2023;Cladis Voigt Trejes Administradora Ltda;PJ;0,343;;0,343;True;False;;;False;False;True;False;0,9999899999999999;1
+84.429.695/0001-11;2023;Mariana Werninghaus de Carvalho;PF;0,023;;0,023;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2023;Ricardo Werninghaus;PF;0,023;;0,023;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2023;Roseli Werninghaus;PF;0,154;;0,154;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2023;Clécio Fábio Zucco;PF;0,01;;0,01;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2023;Miriam Voigt Schwartz Administradora Ltda;PJ;0,343;;0,343;True;False;;;False;False;True;False;1,0;1
+84.429.695/0001-11;2023;Ventura Participações Ltda;PJ;0,468;;0,468;True;False;;;False;False;True;False;0,9160416788000001;2
+84.429.695/0001-11;2023;Valsi Voigt Administradora Ltda;PJ;0,343;;0,343;True;False;;;False;False;True;False;1,0;1
+84.429.695/0001-11;2023;Si Voigt Administradora Ltda;PJ;1,644;;1,644;True;False;;;False;False;True;False;0,86342;1
+84.429.695/0001-11;2023;Clica Voigt Administradora Ltda;PJ;1,665;;1,665;True;False;;;False;False;True;False;0,9999899999999999;1
+84.429.695/0001-11;2023;Arthur Rainui Peixer Behnke;PF;0,003;;0,003;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2023;Fabio Roberto de Oliveira;PF;0,001;;0,001;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2023;Paulo Dario Paranhos Trejes;PF;0,008;;0,008;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2023;G Werninghaus Administradora Ltda;PJ;0,006;;0,006;True;False;;;False;False;True;False;0,9999975;2
+84.429.695/0001-11;2023;Eggon João da Silva Administradora Ltda;PJ;0,994;;0,994;True;False;;;False;False;True;False;0,999998;2
+84.429.695/0001-11;2023;HSG Gestão Ltda;PJ;0,155;;0,155;True;False;;;False;False;True;False;0,9999800000000001;1
+84.429.695/0001-11;2023;Anne Marie Werninghaus;PF;0,003;;0,003;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2023;Gerd da Silva Werninghaus;PF;0,003;;0,003;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2023;Lilian da Silva Werninghaus;PF;0,003;;0,003;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2023;Diether Werninghaus;PF;0,475;;0,475;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2023;Paula da Silva Janssen;PF;0,001;;0,001;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2023;Renata da Silva Janssen Decker;PF;0,001;;0,001;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2023;SWJ Participações Ltda;PJ;0,926;;0,926;True;False;;;False;False;True;False;0,9999700002;2
+84.429.695/0001-11;2023;05 de Maio Participações Ltda;PJ;1,789;;1,789;True;False;;;False;False;True;False;0,9999700002;2
+84.429.695/0001-11;2023;ASG Participações Ltda;PJ;0,211;;0,211;True;False;;;False;False;True;False;0,9999800000999999;2
+84.429.695/0001-11;2023;Analeca Participações Ltda;PJ;0,958;;0,958;True;False;;;False;False;True;False;0,9999700002;2
+84.429.695/0001-11;2023;Pender Participações Ltda;PJ;0,977;;0,977;True;False;;;False;False;True;False;0,9999700002;2
+84.429.695/0001-11;2024;05 de Maio Participações Ltda;PJ;1,791;;1,791;True;False;;;False;False;True;False;1,0;2
+84.429.695/0001-11;2024;Alberto da Silva Geffert;PF;0,155;;0,155;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2024;Amelie Voigt Trejes;PF;0,011;;0,011;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2024;Analeca Participações Ltda;PJ;0,959;;0,959;True;False;;;False;False;True;False;1,0;2
+84.429.695/0001-11;2024;Anne Marie Werninghaus;PF;0,001;;0,001;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2024;Arthur Rainui Peixer Behnke;PF;0,003;;0,003;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2024;ASG Participações Ltda;PJ;0,211;;0,211;True;False;;;False;False;True;False;0,9999899999999999;2
+84.429.695/0001-11;2024;Bruna da Silva Bartsch Langsch;PF;0,02;;0,02;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2024;Bruno Werninghaus de Carvalho;PF;0,001;;0,001;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2024;Cladis Voigt Trejes Administradora Ltda;PJ;0,344;;0,344;True;False;;;False;False;True;False;0,9999899999999999;1
+84.429.695/0001-11;2024;Clica Voigt Administradora Ltda;PJ;1,686;;1,686;True;False;;;False;False;True;False;0,9999899999999999;1
+84.429.695/0001-11;2024;Clécio Fábio Zucco;PF;0,01;;0,01;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2024;Daniel Ricardo Behnke;PF;0,006;;0,006;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2024;Davi Ricardo Behnke;PF;0,008;;0,008;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2024;Diether Werninghaus;PF;0,487;;0,487;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2024;Dora Voigt de Assis;PF;0,014;;0,014;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2024;Eggon João da Silva Administradora Ltda;PJ;0,995;;0,995;True;False;;;False;False;True;False;0,999998;2
+84.429.695/0001-11;2024;EW Administradora Eireli;PJ;0,294;;0,294;True;False;;;False;False;True;False;1,0;1
+84.429.695/0001-11;2024;Fabio Roberto de Oliveira;PF;0,0;;0,0;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2024;Felipe Voigt Trejes;PF;0,011;;0,011;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2024;G Werninghaus Administradora Ltda;PJ;0,006;;0,006;True;False;;;False;False;True;False;0,9999975;2
+84.429.695/0001-11;2024;Gerd da Silva Werninghaus;PF;0,005;;0,005;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2024;HSG Gestão Ltda;PJ;0,155;;0,155;True;False;;;False;False;True;False;1,0;1
+84.429.695/0001-11;2024;Joana Zimmermann da Silva;PF;0,0;;0,0;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2024;Joaquim Werninghaus Tavares;PF;0,001;;0,001;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2024;Júlia da Silva Geffert de Oliveira;PF;0,155;;0,155;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2024;Laura Augusta da Silva;PF;0,006;;0,006;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2024;Lilian da Silva Werninghaus;PF;0,005;;0,005;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2024;LIPEJU Participações Ltda;PJ;0,211;;0,211;True;False;;;False;False;True;False;0,9999899999999999;2
+84.429.695/0001-11;2024;Livia Voigt;PF;0,014;;0,014;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2024;LWB Administradora Eireli;PJ;0,235;;0,235;True;False;;;False;False;True;False;1,0;1
+84.429.695/0001-11;2024;Maia Peixer Behnke;PF;0,003;;0,003;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2024;Mariana Werninghaus de Carvalho;PF;0,024;;0,024;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2024;Miriam Voigt Schwartz Administradora Ltda;PJ;0,344;;0,344;True;False;;;False;False;True;False;1,0;1
+84.429.695/0001-11;2024;Paula da Silva Janssen;PF;0,001;;0,001;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2024;Paulo Dario Paranhos Trejes;PF;0,008;;0,008;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2024;Pedro Voigt Trejes;PF;0,011;;0,011;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2024;PEDRO WERNINGHAU DE CARVALHO;PF;0,0;;0,0;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2024;Pender Participações Ltda;PJ;0,978;;0,978;True;False;;;False;False;True;False;1,0;2
+84.429.695/0001-11;2024;Renata da Silva Janssen Decker;PF;0,001;;0,001;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2024;Ricardo Bartsch Filho;PF;0,02;;0,02;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2024;Ricardo Werninghaus;PF;0,023;;0,023;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2024;Roseli Werninghaus;PF;0,154;;0,154;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2024;Si Voigt Administradora Ltda;PJ;1,67;;1,67;True;False;;;False;False;True;False;0,86342;1
+84.429.695/0001-11;2024;SWJ Participações Ltda;PJ;0,926;;0,926;True;False;;;False;False;True;False;1,0;2
+84.429.695/0001-11;2024;Theo Werninghaus Tavares;PF;0,001;;0,001;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2024;THIAGO PIAZERA DE CARVALHO;PF;0,0;;0,0;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2024;Thomas Werninghaus Tavares;PF;0,001;;0,001;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2024;Valsi Voigt Administradora Ltda;PJ;0,344;;0,344;True;False;;;False;False;True;False;1,0;1
+84.429.695/0001-11;2024;Ventura Participações Ltda;PJ;0,469;;0,469;True;False;;;False;False;True;False;0,91606;2
+84.429.695/0001-11;2024;VITOR WERNINGHAUS DE CARVALHO;PF;0,0;;0,0;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2024;Walter Janssen Neto;PF;0,102;;0,102;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2024;Wernin Administradora Ltda;PJ;0,673;;0,673;True;False;;;False;False;True;False;1,0;1
+84.429.695/0001-11;2024;WPA Participações e Serviços S.A.;PJ;50,122;;50,122;True;False;;;False;False;True;False;0,9999840556261108;3
+84.429.695/0001-11;2024;Zaira Zimmermann Da Silva Fernandes;PF;0,0;;0,0;True;False;;;False;False;True;False;1,0;0
+84.429.695/0001-11;2024;ZZS Administradora Ltda;PJ;0,944;;0,944;True;False;;;False;False;True;False;1,0;2
+47.960.950/0001-21;2023;Conselho Fiscal;PF;0,001;;0,001;False;False;;;False;False;False;False;1,0;0
+47.960.950/0001-21;2023;Fernando Henrique Borges Trajano;PF;0,324;;0,324;True;False;;;False;False;True;False;1,0;0
+47.960.950/0001-21;2023;Ismael Borges Trajano;PF;0,315;;0,315;True;False;;;False;False;True;False;1,0;0
+47.960.950/0001-21;2023;Fabrício Bittar Garcia;PF;0,11;;0,11;True;False;;;False;False;True;False;1,0;0
+47.960.950/0001-21;2023;Flávia Bittar Garcia Faleiros;PF;0,062;;0,062;True;False;;;False;False;True;False;1,0;0
+47.960.950/0001-21;2023;Franco Bittar Garcia;PF;0,051;;0,051;True;False;;;False;False;True;False;1,0;0
+47.960.950/0001-21;2023;Luiza Helena Trajano Inácio Rodrigues;PF;0,886;;0,886;True;False;;;False;False;True;False;1,0;0
+47.960.950/0001-21;2023;LTD Administração e Participações S.A.;PJ;51,396;;51,396;True;False;;;False;False;True;False;1,0;3
+47.960.950/0001-21;2023;Administradores (Conselho de Administração e Diretoria);PF;0,265;;0,265;False;False;;;False;False;False;False;1,0;0
+47.960.950/0001-21;2023;Wagner Garcia Participações S.A.;PJ;3,085;;3,085;True;False;;;False;False;True;False;1,0;1
+47.960.950/0001-21;2024;Banco BTG Pactual S.A.;PJ;5,792;;5,792;False;False;;;False;False;False;False;1,0;0
+47.960.950/0001-21;2024;Fabrício Bittar Garcia;PF;0,113;;0,113;True;False;;;False;False;True;False;1,0;0
+47.960.950/0001-21;2024;Fernando Henrique Borges Trajano;PF;0,29;;0,29;True;False;;;False;False;True;False;1,0;0
+47.960.950/0001-21;2024;Flávia Bittar Garcia Faleiros;PF;0,062;;0,062;True;False;;;False;False;True;False;1,0;0
+47.960.950/0001-21;2024;Franco Bittar Garcia;PF;0,051;;0,051;True;False;;;False;False;True;False;1,0;0
+47.960.950/0001-21;2024;Ismael Borges Trajano;PF;0,258;;0,258;True;False;;;False;False;True;False;1,0;0
+47.960.950/0001-21;2024;LTD Administração e Participações S.A.;PJ;46,934;;46,934;True;False;;;False;False;True;False;0,9999931953724401;3
+47.960.950/0001-21;2024;Luiza Helena Trajano Inácio Rodrigues;PF;0,87;;0,87;True;False;;;False;False;True;False;1,0;0
+47.960.950/0001-21;2024;Wagner Garcia Participações S.A.;PJ;2,818;;2,818;True;False;;;False;False;True;False;0,9999899999999999;1
+16.404.287/0001-55;2023;Daniel Feffer;PF;3,532;;3,532;True;False;;;True;False;True;False;1,0;0
+16.404.287/0001-55;2023;Jorge Feffer;PF;3,411;;3,411;True;False;;;True;False;True;False;1,0;0
+16.404.287/0001-55;2023;Ruben Feffer;PF;3,442;;3,442;True;False;;;True;False;True;False;1,0;0
+16.404.287/0001-55;2023;David Feffer;PF;3,926;;3,926;True;False;;;True;False;True;False;1,0;0
+16.404.287/0001-55;2023;Suzano Holding S.A.;PJ;27,005;;27,005;True;False;;;True;False;True;False;0,53871;1
+16.404.287/0001-55;2023;Alden Fundo de Investimento em Ações;PJ;1,921;;1,921;True;False;;;True;False;True;False;1,0;1
+16.404.287/0001-55;2024;Alden Fundo de Investimento em Ações;PJ;2,006;;2,006;True;False;;;True;False;True;False;1,00001;1
+16.404.287/0001-55;2024;Daniel Feffer;PF;3,687;;3,687;True;False;;;True;False;True;False;1,0;0
+16.404.287/0001-55;2024;David Feffer;PF;4,098;;4,098;True;False;;;True;False;True;False;1,0;0
+16.404.287/0001-55;2024;Jorge Feffer;PF;3,657;;3,657;True;False;;;True;False;True;False;1,0;0
+16.404.287/0001-55;2024;Ruben Feffer;PF;3,593;;3,593;True;False;;;True;False;True;False;1,0;0
+16.404.287/0001-55;2024;Suzano Holding S.A.;PJ;28,189;;28,189;True;False;;;True;False;True;False;0,71901;1
+02.916.265/0001-60;2023;J&F Investimentos S.A.;PJ;41,47;;41,47;True;False;;;True;False;True;False;0,9598289008999998;2
+02.916.265/0001-60;2023;BNDES Participações S.A. - BNDESPAR;PJ;20,813;;20,813;False;False;União;;True;False;False;False;1,0;0
+02.916.265/0001-60;2023;Fundo de Investimento em Participações Multiestrategia Formosa;PJ;7,36;;7,36;True;False;;;False;False;True;False;0,99505;2
+02.916.265/0001-60;2024;BNDES Participações S.A. - BNDESPAR;PJ;20,813;;20,813;False;False;União;;True;False;False;False;1,0;0
+02.916.265/0001-60;2024;Capital Research and Management Company;PJ;5,068;;5,068;False;False;;;False;False;False;False;1,0;0
+02.916.265/0001-60;2024;J&F Investimentos S.A.;PJ;23,691;;23,691;True;False;;;True;False;True;False;0,9592051095999998;2
+02.916.265/0001-60;2024;JBS PARTICIPAÇÕES SOCIETÁRIAS S.A.;PJ;24,793;;24,793;True;False;;;False;False;True;False;1,0;5
+33.611.500/0001-19;2023;Capital International Investors;PF;0,0;;6,529;False;False;;;False;False;False;False;1,0;0
+33.611.500/0001-19;2023;Gerval Investimentos Ltda.;PJ;0,0;;0,269;True;False;;;False;False;True;False;1,0;0
+33.611.500/0001-19;2023;Metalúrgica Gerdau S.A.;PJ;97,258;;32,442;True;False;;;False;False;True;False;0,26833999999999997;2
+33.611.500/0001-19;2024;Capital International Investors;PF;0,0;;6,391;False;False;;;False;False;False;False;1,0;0
+33.611.500/0001-19;2024;Gerval Investimentos Ltda.;PJ;0,0;;0,263;True;False;;;False;False;True;False;1,0;0
+33.611.500/0001-19;2024;Metalúrgica Gerdau S.A.;PJ;97,547;;33,339;True;False;;;False;False;True;False;0,28251000000000004;2
+89.637.490/0001-45;2023;BlackRock Inc;PJ;2,28;;4,23;False;False;;;False;False;False;False;1,0;0
+89.637.490/0001-45;2023;Monteiro Aranha S/A;PJ;2,78;;4,42;False;False;;;True;False;False;False;1,0;0
+89.637.490/0001-45;2023;Klabin Irmãos S.A.;PJ;45,41;;16,83;True;False;;;True;False;True;False;0,9999987476000001;3
+89.637.490/0001-45;2023;The Bank Of New York Department;PJ;2,98;;5,52;False;False;;;False;False;False;False;1,0;0
+89.637.490/0001-45;2023;Niblak Participações S/A;PJ;6,82;;2,53;True;False;;;True;False;True;False;0,9999974958;3
+89.637.490/0001-45;2024;BlackRock Inc;PJ;2,229;;4,133;False;False;;;False;False;False;False;1,0;0
+89.637.490/0001-45;2024;KLABIN IRMÃOS S.A.;PJ;45,412;;16,828;True;False;;;True;False;True;False;0,9959914659000001;3
+89.637.490/0001-45;2024;Niblak Participações S/A;PJ;6,822;;2,528;True;False;;;True;False;True;False;0,9980048258;3
+89.637.490/0001-45;2024;T. Rowe Price Associates;PJ;2,786;;5,161;False;False;;;False;False;False;False;1,0;0
+89.637.490/0001-45;2024;The Bank Of New York Department;PJ;3,014;;5,584;False;False;;;False;False;False;False;1,0;0
+07.859.971/0001-30;2023;Companhia Energética de Minas Gerais;PJ;36,967;;21,676;True;False;;Estado: MINAS GERAIS;True;False;True;False;0,17037;1
+07.859.971/0001-30;2023;ISA Investimentos e Participações do Brasil S.A.;PJ;26,032;;14,879;True;False;;;True;False;True;False;0,5135958900000002;2
+07.859.971/0001-30;2024;Companhia Energética de Minas Gerais;PJ;36,967;;21,676;True;False;;Estado: MINAS GERAIS;True;False;True;False;0,17037;1
+07.859.971/0001-30;2024;ISA Investimentos e Participações do Brasil S.A.;PJ;26,032;;14,879;True;False;;;True;False;True;False;0,5135907489000001;2
+60.894.730/0001-05;2023;Previdência Usiminas;PJ;4,836;;2,722;True;False;;;True;False;True;False;1,0;0
+60.894.730/0001-05;2023;Prosid Investiments S.C.A.;PJ;4,141;;2,412;True;False;;;True;False;True;False;1,0;1
+60.894.730/0001-05;2023;Metal One Corporation;PJ;0,108;;0,061;True;False;;;True;False;True;False;1,0;2
+60.894.730/0001-05;2023;Mitsubishi Corporation;PJ;1,056;;0,594;True;False;;;True;False;True;False;1,0;1
+60.894.730/0001-05;2023;Ternium Argentina S.A;PJ;2,07;;1,206;True;False;;;True;False;True;False;1,0;1
+60.894.730/0001-05;2023;"Companhia Siderúrgica Nacional (""GRUPO"")";PJ;15,118;;12,909;False;False;;;False;False;False;False;1,0;0
+60.894.730/0001-05;2023;Nippon Steel Corporation;PJ;31,24;;17,833;True;False;;;True;False;True;False;1,0;1
+60.894.730/0001-05;2023;Ternium Investiments S.àr.l;PJ;28,183;;16,42;True;False;;;True;False;True;False;1,0;1
+60.894.730/0001-05;2023;Confab Industrial S.A.;PJ;5,176;;3,015;True;False;;;True;False;True;False;0,6884;1
+60.894.730/0001-05;2023;BlackRock, Inc.;PJ;0,0;;5,226;False;False;;;False;False;False;False;1,0;0
+60.894.730/0001-05;2023;Plural Investimentos Gestão de Recursos LTDA;PJ;0,0;;2,207;False;False;;;False;False;False;False;1,0;0
+60.894.730/0001-05;2024;"Companhia Siderúrgica Nacional (""GRUPO"")";PJ;15,118;;12,909;False;False;;;False;False;False;False;1,0;0
+60.894.730/0001-05;2024;Confab Industrial S.A.;PJ;6,737;;3,894;True;False;;;True;False;True;False;0,9921910534;1
+60.894.730/0001-05;2024;Mitsubishi Corporation;PJ;0,528;;0,297;True;False;;;True;False;True;False;1,0;0
+60.894.730/0001-05;2024;Nippon Steel Corporation;PJ;22,139;;12,711;True;False;;;True;False;True;False;1,0;0
+60.894.730/0001-05;2024;PLURAL INVESTIMENTOS GESTÃO DE RECURSOS LTDA.;PJ;0,0;;2,207;False;False;;;False;False;False;False;1,0;0
+60.894.730/0001-05;2024;Previdência Usiminas;PJ;4,836;;2,722;True;False;;;True;False;True;False;1,0;1
+60.894.730/0001-05;2024;Prosid Investiments S.C.A.;PJ;5,389;;3,115;True;False;;;True;False;True;False;0,9998999999999999;1
+60.894.730/0001-05;2024;Ternium Argentina S.A;PJ;2,695;;1,558;True;False;;;True;False;True;False;0,62485;2
+60.894.730/0001-05;2024;Ternium Investiments S.àr.l;PJ;34,486;;19,967;True;False;;;True;False;True;False;0,62025;2
+42.150.391/0001-70;2023;NSP Investimentos S.A. - Em Recuperação Judicial;PJ;50,111;;38,323;True;False;;;True;False;True;False;0,5853;1
+42.150.391/0001-70;2023;Petróleo Brasileiro S.A. - Petrobras;PJ;47,032;;36,15;False;False;;;True;True;True;False;1,0;0
+42.150.391/0001-70;2023;NOVONOR S.A. - Em Recuperação Judicial;PJ;0,0;;0,001;True;False;;;True;False;True;False;0,44953878056723995;4
+42.150.391/0001-70;2023;ADR's;PJ;0,0;;7,349;False;False;;;False;False;False;False;1,0;0
+42.150.391/0001-70;2024;ADR's;PJ;0,0;;8,049;False;False;;;False;False;False;False;1,0;0
+42.150.391/0001-70;2024;NORGES BANK;PJ;0,0;;2,419;False;False;;;False;False;False;False;1,0;0
+42.150.391/0001-70;2024;NOVONOR S.A. - Em Recuperação Judicial;PJ;0,0;;0,0;True;False;;;True;False;True;False;0,4495034369999999;4
+42.150.391/0001-70;2024;NSP Investimentos S.A. - Em Recuperação Judicial;PJ;50,111;;38,323;True;False;;;True;False;True;False;0,26309436167609995;5
+42.150.391/0001-70;2024;Petróleo Brasileiro S.A. - Petrobras;PJ;47,032;;36,15;False;False;;;True;True;True;False;1,0;0
+07.526.557/0001-00;2023;Interbrew International BV;PJ;53,58;;53,58;True;False;;;True;False;True;False;0,8690808504680001;5
+07.526.557/0001-00;2023;Ambrew S.à.r.l;PJ;8,17;;8,17;True;False;;;True;True;True;False;1,0;1
+07.526.557/0001-00;2023;Fundação Zerrenner;PJ;10,22;;10,22;False;False;;;True;True;True;False;1,0;0
+07.526.557/0001-00;2024;Ambrew S.à.r.l;PJ;8,172;;8,172;False;False;;;True;True;True;False;1,0;1
+07.526.557/0001-00;2024;Fundação Zerrenner;PJ;10,217;;10,217;False;False;;;True;True;True;False;1,0;0
+07.526.557/0001-00;2024;Interbrew International BV;PJ;53,572;;53,572;True;False;;;True;False;True;False;0,8691;5
+33.256.439/0001-39;2023;Parth Do Brasil Participações Ltda;PJ;7,682;;7,682;False;False;;;True;False;False;True;1,0;0
+33.256.439/0001-39;2023;Ultra S.A. Participações;PJ;25,071;;25,071;False;False;;;True;False;False;True;1,0;0
+33.256.439/0001-39;2023;BlackRock Inc.;PJ;5,005;;5,005;False;False;;;False;False;False;False;1,0;0
+33.256.439/0001-39;2023;Canada Pension Plan Investment Board;PJ;5,052;;5,052;False;False;;;False;False;False;False;1,0;0
+33.256.439/0001-39;2024;BlackRock Inc.;PJ;5,004;;5,004;False;False;;;False;False;False;False;1,0;0
+33.256.439/0001-39;2024;Canada Pension Plan Investment Board;PJ;5,051;;5,051;False;False;;;False;False;False;False;1,0;0
+33.256.439/0001-39;2024;Parth Do Brasil Participações Ltda;PJ;7,68;;7,68;False;False;;;True;False;False;True;1,0;0
+33.256.439/0001-39;2024;Ultra S.A. Participações;PJ;25,067;;25,067;False;False;;;True;False;False;True;1,0;0

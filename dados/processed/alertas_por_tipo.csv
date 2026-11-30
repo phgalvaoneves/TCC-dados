@@ -1,0 +1,155 @@
+﻿alerta;empresas_ano
+nº de ações da DFP em milhares: multiplicado por #;424
+pirâmide;289
+PL <= # (sai da especificação principal);158
+sem DFP consolidada em t: usada a individual;99
+mudança de controle em t;80
+dívida financeira fora das contas #/# somada (R$ # mi);41
+referência de voto = signatários de acordo não verificado (#% das ON);35
+escala do nº de ações não confirmada: FRE sem capital ou com razão estranha, e sem LPA;27
+nº de ações da DFP em milhares (pelo LPA): multiplicado por #;25
+coluna do ano anterior vazia ou implausível na DFP #: usada a DFP # (ind);23
+versão do FRE t-# entregue em #-#-#, depois de #/#/t (posição acionária datada antes de #/#/t;20
+conferir);20
+Q = # fora da faixa usual: conferir valor de mercado;17
+sem valores plausíveis para # (DRE): controles de t-# faltantes;16
+valor de mercado < #% do ativo com o nº de ações da DFP: nº de ações multiplicado por #;15
+PN com #x os direitos econômicos da ON: CFR ponderado pelos direitos;14
+percentuais do FRE não batiam com as quantidades de ações: recalculados pelas quantidades;10
+Q = -# fora da faixa usual: conferir valor de mercado;10
+signatário de acordo fora do bloco (acordo não verificado como de controle): BNDES Participações S.A. - BNDESPAR #% ON;8
+teto de voto de #%: VOT = min(VOT nominal, teto);8
+sem controlador;8
+escala do nº de ações não confirmada (DFP/FRE = #, DFP/LPA = #): conferir;8
+EQPA#: último negócio # pregões antes do fim do ano, # pregões com negócio no ano: preço tratado como indisponível;7
+signatário de acordo fora do bloco (acordo não verificado como de controle): BNDES Participações S.A. #% ON;6
+DRE de # com período parcial (#-#-# a #-#-#): crescimento faltante;6
+ON sem preço válido no ano: preço de EMAE# (imputado);5
+classe PN (#% das PN) sem preço válido no ano: preço de ON (imputado);5
+classe PNB (#% das PN) sem preço válido no ano: preço de EQPA# (imputado);5
+ON sem preço válido no ano: preço de GOLL# / # (imputado);5
+classe PNB (#% das PN) sem preço válido no ano: preço de COCE# (imputado);5
+ON sem preço válido no ano: preço de AZUL# / # (imputado);5
+classe PNB (#% das PN) sem preço válido no ano: preço de SNSY# (imputado);5
+ON sem preço válido no ano: preço de HOOT# (imputado);5
+ON sem preço válido no ano: preço de BOBR# (imputado);5
+ON sem preço válido no ano: preço de MGEL# (imputado);5
+signatário de acordo fora do bloco (acordo não verificado como de controle): Península II Fundo de Investimento em Parti;5
+ON sem preço válido no ano: preço de SHUL# (imputado);5
+MTSA#: último negócio # pregões antes do fim do ano, # pregões com negócio no ano: preço tratado como indisponível;5
+ON sem preço válido no ano: preço de MTSA# (imputado);5
+signatário de acordo fora do bloco (acordo não verificado como de controle): CAIXA DE PREVID.DOS FUNC.DO BANCO DO BRASIL;5
+signatário de acordo fora do bloco (acordo não verificado como de controle): Monteiro Aranha S/A #% ON;4
+ON sem preço válido no ano: preço de HETA# (imputado);4
+IPO em t (primeiro pregão #), depois do FRE t-#: usada a estrutura do FRE t;4
+VOT inclui a PN, que vota;4
+ON sem preço válido no ano: preço de TFCO# / # (imputado);4
+signatário de acordo fora do bloco (acordo não verificado como de controle): Dahua Europe B.V. #% ON;4
+ON sem preço válido no ano: preço de RSUL# (imputado);4
+coluna do ano anterior vazia ou implausível na DFP #: usada a DFP # (con);4
+signatário de acordo fora do bloco (acordo não verificado como de controle): CAIXA DE PREVIDÊNCIA DOS FUNCIONÁRIOS DO BA;3
+signatário de acordo fora do bloco (acordo não verificado como de controle): Trip Participações S.A. #% ON, Trip Investi;3
+signatário de acordo fora do bloco (acordo não verificado como de controle): OCP International Cooperatieve U.A. #% ON, ;3
+FRE t-# sem acionistas diretos (só Outros e tesouraria): propriedade faltante;3
+ações em tesouraria (ORDIN) = #% da classe, acima do limite da RCVM #: tesouraria ignorada;3
+ON sem preço válido no ano: preço de LUXM# (imputado);3
+signatário de acordo fora do bloco (acordo não verificado como de controle): Atmos Capital Gestão de Recursos Ltda. #% O;3
+signatário de acordo fora do bloco (acordo não verificado como de controle): PACIFIC MEZZ PTE LIMITED #% ON, HPT FUNDO D;3
+CEEB#: último negócio # pregões antes do fim do ano, # pregões com negócio no ano: preço tratado como indisponível;3
+signatário de acordo fora do bloco (acordo não verificado como de controle): OPPORTUNITY HDF ADMINISTRADORA DE RECURSOS ;3
+coluna do ano anterior vazia ou implausível na DFP #: usada a DFP # da predecessora (con);3
+signatário de acordo fora do bloco (acordo não verificado como de controle): Denio Alves Lindo #% ON;3
+classe PNB (#% das PN) sem preço válido no ano: preço de CEEB# (imputado);3
+signatário de acordo fora do bloco (acordo não verificado como de controle): CSHG # FUNDO DE INVESTIMENTO EM ACOES - INV;3
+signatário de acordo fora do bloco (acordo não verificado como de controle): ANTFIN SINGAPORE HOLDING PTE. LTD #% ON;3
+signatário de acordo fora do bloco (acordo não verificado como de controle): Fundo de Investimento do Fundo de Garantia ;2
+signatário de acordo fora do bloco (acordo não verificado como de controle): CG II FUNDO DE INVESTIMENTO MULTIMERCADO CR;2
+signatário de acordo fora do bloco (acordo não verificado como de controle): Fundo de Investimento em Participações Axxo;2
+ON sem preço válido no ano: preço de BAUH# (imputado);2
+signatário de acordo fora do bloco (acordo não verificado como de controle): Japão Brasil Minério de Ferro Participações;2
+signatário de acordo fora do bloco (acordo não verificado como de controle): HIX Investimentos Ltda. #% ON;2
+signatário de acordo fora do bloco (acordo não verificado como de controle): Magnólia Fundo de Investimento em Participa;2
+SHUL#: último negócio # pregões antes do fim do ano, # pregões com negócio no ano: preço tratado como indisponível;2
+HETA#: último negócio # pregões antes do fim do ano, # pregões com negócio no ano: preço tratado como indisponível;2
+classe PNA (#% das PN) sem preço válido no ano: preço de ELET# (imputado);2
+signatário de acordo fora do bloco (acordo não verificado como de controle): BNDES Participações S.A. - BNDESPAR #% ON, ;2
+classe PNC (#% das PN) sem preço válido no ano: preço de EQPA# (imputado);2
+COCE#: último negócio # pregões antes do fim do ano, # pregões com negócio no ano: preço tratado como indisponível;2
+ON sem preço válido no ano: preço de COCE# (imputado);2
+ON sem preço válido no ano: preço de TEKA# (imputado);2
+CTKA#: último negócio # pregões antes do fim do ano, # pregões com negócio no ano: preço tratado como indisponível;2
+ON sem preço válido no ano: preço de CTKA# (imputado);2
+EKTR#: último negócio # pregões antes do fim do ano, # pregões com negócio no ano: preço tratado como indisponível;2
+ON sem preço válido no ano: preço de EKTR# (imputado);2
+signatário de acordo fora do bloco (acordo não verificado como de controle): BlackRock, Inc. #% ON;2
+signatário de acordo fora do bloco (acordo não verificado como de controle): ALASKA POLAND FUNDO DE INVESTIMENTO DE AÇÕE;2
+signatário de acordo fora do bloco (acordo não verificado como de controle): Antonio Alves Benjamin Neto #% ON, Bruno Mo;2
+signatário de acordo fora do bloco (acordo não verificado como de controle): Economico Agro Pastoril Industrial S/A #% O;2
+signatário de acordo fora do bloco (acordo não verificado como de controle): EDP Energias do Brasil S.A. #% ON, GERAÇÃO ;2
+MWET#: último negócio # pregões antes do fim do ano, # pregões com negócio no ano: preço tratado como indisponível;2
+ON sem preço válido no ano: preço de MWET# (imputado);2
+ativo total < R$ # milhões (empresa sem operação?): sai da especificação principal;2
+signatário de acordo fora do bloco (acordo não verificado como de controle): Gama Participações Ltda. #% ON, BDMGTEC Par;1
+SNSY#: último negócio # pregões antes do fim do ano, # pregões com negócio no ano: preço tratado como indisponível;1
+signatário de acordo fora do bloco (acordo não verificado como de controle): G.A. Brasil VII Fundo de Investimentos em P;1
+BOBR#: último negócio # pregões antes do fim do ano, # pregões com negócio no ano: preço tratado como indisponível;1
+signatário de acordo fora do bloco (acordo não verificado como de controle): Jussara Elaine Simões #% ON, Solange Maria ;1
+signatário de acordo fora do bloco (acordo não verificado como de controle): Sandra Bardella R. M. Soares #% ON, Monica ;1
+BDLL#: último negócio # pregões antes do fim do ano, # pregões com negócio no ano: preço tratado como indisponível;1
+ON sem preço válido no ano: preço de BDLL# (imputado);1
+CPLE#: último negócio # pregões antes do fim do ano, # pregões com negócio no ano: preço tratado como indisponível;1
+classe PNA (#% das PN) sem preço válido no ano: preço de CPLE# (imputado);1
+CPLE#: salto de preço de #x em # (desdobramento ou grupamento depois de #/#);1
+nº de ações da DFP ajustado para a data do preço (x#);1
+ações em tesouraria (PREF) = #% da classe, acima do limite da RCVM #: tesouraria ignorada;1
+signatário de acordo fora do bloco (acordo não verificado como de controle): GIF V Pipe Fundo de Investimento em Partici;1
+signatário de acordo fora do bloco (acordo não verificado como de controle): José Oswaldo Morales Júnior #% ON, Helenice;1
+signatário de acordo fora do bloco (acordo não verificado como de controle): BNDES Participações - BNDESPAR #% ON, Elbru;1
+gestora de recursos marcada como controladora no FRE, ignorada: SAFRA ASSET MANAGEMENT LTDA;1
+signatário de acordo fora do bloco (acordo não verificado como de controle): SAFRA ASSET MANAGEMENT LTDA #% ON;1
+signatário de acordo fora do bloco (acordo não verificado como de controle): Olonk Empreendimentos e Participações S.A. ;1
+signatário de acordo fora do bloco (acordo não verificado como de controle): HELIO BORENSTEIN S.A. ADMINISTRAÇÃO PARTIC.;1
+classe PNA (#% das PN) sem preço válido no ano: preço de ON (imputado);1
+classe PNB (#% das PN) sem preço válido no ano: preço de ON (imputado);1
+classe PN (#% das PN) sem preço válido no ano: preço de unit IGTI# (imputado);1
+gestora de recursos marcada como controladora no FRE, ignorada: Dynamo Administração de Recursos Ltda.;1
+signatário de acordo fora do bloco (acordo não verificado como de controle): Dynamo Administração de Recursos Ltda. #% O;1
+signatário de acordo fora do bloco (acordo não verificado como de controle): BDMGTEC Participação S/A #% ON, BNDES Parti;1
+signatário de acordo fora do bloco (acordo não verificado como de controle): BNDESPAR #% ON;1
+escala do nº de ações não confirmada (DFP/FRE = #e-#, DFP/LPA = #e-#): conferir;1
+valor de mercado < #% do ativo com o nº de ações da DFP: usado o nº de ações do FRE t-#;1
+signatário de acordo fora do bloco (acordo não verificado como de controle): Equitas Administração de Fundos de Investim;1
+signatário de acordo fora do bloco (acordo não verificado como de controle): Antonio Alves Benjamim Neto #% ON, Bruno Mo;1
+TEKA#: último negócio # pregões antes do fim do ano, # pregões com negócio no ano: preço tratado como indisponível;1
+signatário de acordo fora do bloco (acordo não verificado como de controle): GERAÇÃO L. PAR FUNDO DE INVESTIMENTO #% ON,;1
+signatário de acordo fora do bloco (acordo não verificado como de controle): BNDES Participações - BNDESPAR #% ON, Gama ;1
+classe PNA (#% das PN) sem preço válido no ano: preço de EQPA# (imputado);1
+signatário de acordo fora do bloco (acordo não verificado como de controle): POSCO #% ON, China Steel Corporation #% ON,;1
+signatário de acordo fora do bloco (acordo não verificado como de controle): Trip Participações S.A. #% ON, Rio Novo Loc;1
+gestora de recursos marcada como controladora no FRE, ignorada: DYNAMO ADMINISTRAÇÃO DE RECURSOS LTDA;1
+signatário de acordo fora do bloco (acordo não verificado como de controle): OCP International Coöperatieve U.A. #% ON, ;1
+gestora de recursos marcada como controladora no FRE, ignorada: BlackRock Inc;1
+signatário de acordo fora do bloco (acordo não verificado como de controle): BlackRock Inc #% ON;1
+gestora de recursos marcada como controladora no FRE, ignorada: NORGES BANK, BlackRock;1
+TXRX#: último negócio # pregões antes do fim do ano, # pregões com negócio no ano: preço tratado como indisponível;1
+ON sem preço válido no ano: preço de TXRX# (imputado);1
+ELET#: último negócio # pregões antes do fim do ano, # pregões com negócio no ano: preço tratado como indisponível;1
+classe PNC (#% das PN) sem preço válido no ano: preço de ELET# (imputado);1
+FICT#: último negócio # pregões antes do fim do ano, # pregões com negócio no ano: preço tratado como indisponível;1
+ON sem preço no ano: valor de mercado incompleto;1
+Q = nan fora da faixa usual: conferir valor de mercado;1
+EMAE#: último negócio # pregões antes do fim do ano, # pregões com negócio no ano: preço tratado como indisponível;1
+escala da DFP de t declarada em UNIDADE, mas em milhares (confere com t-#): multiplicado por #;1
+signatário de acordo fora do bloco (acordo não verificado como de controle): BlackRock Inc. #% ON;1
+signatário de acordo fora do bloco (acordo não verificado como de controle): BNDES Participações - BNDESPAR #% ON, Emves;1
+signatário de acordo fora do bloco (acordo não verificado como de controle): Fundo Brasil de Internacionalização de Empr;1
+signatário de acordo fora do bloco (acordo não verificado como de controle): China Steel Corporation #% ON, Japão Brasil;1
+soma >= #%: conferir se é acordo de controle;1
+signatário de acordo fora do bloco (acordo não verificado como de controle): Calfinco, INC. #% ON, Rio Novo Locações Ltd;1
+CRPG#: último negócio # pregões antes do fim do ano, # pregões com negócio no ano: preço tratado como indisponível;1
+ON sem preço válido no ano: preço de CRPG# (imputado);1
+signatário de acordo fora do bloco (acordo não verificado como de controle): OCP International Coöperatieve U.A. #% ON;1
+ESTR#: último negócio # pregões antes do fim do ano, # pregões com negócio no ano: preço tratado como indisponível;1
+ON sem preço válido no ano: preço de ESTR# (imputado);1
+classe PNC (#% das PN) sem preço válido no ano: preço de CPLE# (imputado);1
+signatário de acordo fora do bloco (acordo não verificado como de controle): GUILHERME MOGNON SCHEFFER #% ON;1
